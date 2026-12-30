@@ -1,0 +1,9 @@
+node_modules
+dist
+*.local
+.DS_Store
+.agents
+.kiro
+/1.webp
+/2.png
+/3.png
